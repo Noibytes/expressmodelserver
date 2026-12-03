@@ -1,0 +1,16 @@
+const express=require('express')
+const router=express.Router()
+
+router.get('/',(req,res)=>{
+res.send("All employees")
+})
+
+router.get('/:id',(req,res)=>{
+    res.send("Employee ID"+ req.params.id)
+})
+
+router.post('/', (req, res) => {
+    res.send("Employee added");
+});
+
+module.exports = router;
